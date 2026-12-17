@@ -1,4 +1,4 @@
-FROM php:8.5.13-fpm-alpine
+FROM php:8.5.14-fpm-alpine
 
 LABEL org.opencontainers.image.title="wordpress-php" \
       org.opencontainers.image.description="php-fpm docker image for my WordPress stack" \
